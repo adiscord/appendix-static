@@ -1,0 +1,37 @@
+[
+  {
+    "id": "calculator",
+    "glyph": "÷",
+    "label": "Calculator",
+    "color": "#ff9f0a",
+    "entry": "https://adiscord.github.io/appendix-static/calculator/{platform}/mf-manifest.json"
+  },
+  {
+    "id": "todos",
+    "glyph": "✓",
+    "label": "Todos",
+    "color": "#34c759",
+    "entry": "https://adiscord.github.io/appendix-static/todos/{platform}/mf-manifest.json"
+  },
+  {
+    "id": "weather",
+    "glyph": "☁",
+    "label": "Weather",
+    "color": "#64d2ff",
+    "entry": "https://adiscord.github.io/appendix-static/weather/{platform}/mf-manifest.json"
+  },
+  {
+    "id": "snake",
+    "glyph": "◎",
+    "label": "Snake",
+    "color": "#30d158",
+    "entry": "https://adiscord.github.io/appendix-static/snake/{platform}/mf-manifest.json"
+  },
+  {
+    "id": "memory",
+    "glyph": "♠",
+    "label": "Memory",
+    "color": "#bf5af2",
+    "entry": "https://adiscord.github.io/appendix-static/memory/{platform}/mf-manifest.json"
+  }
+]
