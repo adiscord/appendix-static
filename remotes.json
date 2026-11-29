@@ -33,5 +33,12 @@
     "label": "Memory",
     "color": "#bf5af2",
     "entry": "https://adiscord.github.io/appendix-static/memory/{platform}/mf-manifest.json"
+  },
+  {
+    "id": "glow",
+    "glyph": "●",
+    "label": "Glow",
+    "color": "#ffd60a",
+    "entry": "https://adiscord.github.io/appendix-static/glow/{platform}/mf-manifest.json"
   }
 ]
