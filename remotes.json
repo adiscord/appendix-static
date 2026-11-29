@@ -39,6 +39,7 @@
     "glyph": "●",
     "label": "Glow",
     "color": "#ffd60a",
+    "fullscreen": true,
     "entry": "https://adiscord.github.io/appendix-static/glow/{platform}/mf-manifest.json"
   }
 ]
