@@ -354,9 +354,7 @@
           "sync": []
         }
       },
-      "usedIn": [
-        "./App"
-      ],
+      "usedIn": [],
       "usedExports": [],
       "fallback": ""
     }
@@ -368,8 +366,7 @@
       "id": "glow:App",
       "name": "App",
       "requires": [
-        "react-native",
-        "react"
+        "react-native"
       ],
       "file": "remotes\\glow\\App",
       "assets": {
