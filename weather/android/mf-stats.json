@@ -371,7 +371,7 @@
         "react-native",
         "react"
       ],
-      "file": "remotes\\weather\\App",
+      "file": "remotes/weather/App",
       "assets": {
         "js": {
           "sync": [

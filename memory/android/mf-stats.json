@@ -371,7 +371,7 @@
         "react-native",
         "react"
       ],
-      "file": "remotes\\memory\\App",
+      "file": "remotes/memory/App",
       "assets": {
         "js": {
           "sync": [

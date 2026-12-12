@@ -354,9 +354,7 @@
           "sync": []
         }
       },
-      "usedIn": [
-        "./App"
-      ],
+      "usedIn": [],
       "usedExports": [],
       "fallback": ""
     }
@@ -368,10 +366,9 @@
       "id": "todos:App",
       "name": "App",
       "requires": [
-        "react-native",
-        "react"
+        "react-native"
       ],
-      "file": "remotes\\todos\\App",
+      "file": "remotes/todos/App",
       "assets": {
         "js": {
           "sync": [

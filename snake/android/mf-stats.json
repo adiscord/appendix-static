@@ -371,7 +371,7 @@
         "react-native",
         "react"
       ],
-      "file": "remotes\\snake\\App",
+      "file": "remotes/snake/App",
       "assets": {
         "js": {
           "sync": [

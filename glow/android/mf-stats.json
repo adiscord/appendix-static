@@ -368,7 +368,7 @@
       "requires": [
         "react-native"
       ],
-      "file": "remotes\\glow\\App",
+      "file": "remotes/glow/App",
       "assets": {
         "js": {
           "sync": [

@@ -371,7 +371,7 @@
         "react-native",
         "react"
       ],
-      "file": "remotes\\calculator\\App",
+      "file": "remotes/calculator/App",
       "assets": {
         "js": {
           "sync": [
