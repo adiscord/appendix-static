@@ -41,5 +41,12 @@
     "color": "#ffd60a",
     "fullscreen": true,
     "entry": "https://adiscord.github.io/appendix-static/glow/{platform}/mf-manifest.json"
+  },
+  {
+    "id": "infrared",
+    "glyph": "💡",
+    "label": "ИК-пульт",
+    "color": "#ff9f43",
+    "entry": "https://adiscord.github.io/appendix-static/infrared/{platform}/mf-manifest.json"
   }
 ]
