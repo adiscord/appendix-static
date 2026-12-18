@@ -1,52 +1,59 @@
 [
   {
     "id": "calculator",
+    "version": 5,
     "glyph": "÷",
     "label": "Calculator",
     "color": "#ff9f0a",
-    "entry": "https://adiscord.github.io/appendix-static/calculator/{platform}/mf-manifest.json"
+    "entry": "https://adiscord.github.io/appendix-static/calculator/v5/{platform}/calculator_v5.container.js.bundle"
   },
   {
     "id": "todos",
+    "version": 8,
     "glyph": "✓",
     "label": "Todos",
     "color": "#34c759",
-    "entry": "https://adiscord.github.io/appendix-static/todos/{platform}/mf-manifest.json"
+    "entry": "https://adiscord.github.io/appendix-static/todos/v8/{platform}/todos_v8.container.js.bundle"
   },
   {
     "id": "weather",
+    "version": 5,
     "glyph": "☁",
     "label": "Weather",
     "color": "#64d2ff",
-    "entry": "https://adiscord.github.io/appendix-static/weather/{platform}/mf-manifest.json"
+    "entry": "https://adiscord.github.io/appendix-static/weather/v5/{platform}/weather_v5.container.js.bundle"
   },
   {
     "id": "snake",
+    "version": 4,
     "glyph": "◎",
     "label": "Snake",
     "color": "#30d158",
-    "entry": "https://adiscord.github.io/appendix-static/snake/{platform}/mf-manifest.json"
+    "entry": "https://adiscord.github.io/appendix-static/snake/v4/{platform}/snake_v4.container.js.bundle"
   },
   {
     "id": "memory",
+    "version": 3,
     "glyph": "♠",
     "label": "Memory",
     "color": "#bf5af2",
-    "entry": "https://adiscord.github.io/appendix-static/memory/{platform}/mf-manifest.json"
+    "entry": "https://adiscord.github.io/appendix-static/memory/v3/{platform}/memory_v3.container.js.bundle"
   },
   {
     "id": "glow",
+    "version": 11,
     "glyph": "●",
     "label": "Glow",
     "color": "#ffd60a",
     "fullscreen": true,
-    "entry": "https://adiscord.github.io/appendix-static/glow/{platform}/mf-manifest.json"
+    "entry": "https://adiscord.github.io/appendix-static/glow/v11/{platform}/glow_v11.container.js.bundle"
   },
   {
     "id": "infrared",
+    "version": 4,
     "glyph": "💡",
     "label": "ИК-пульт",
     "color": "#ff9f43",
-    "entry": "https://adiscord.github.io/appendix-static/infrared/{platform}/mf-manifest.json"
+    "entry": "https://adiscord.github.io/appendix-static/infrared/v4/{platform}/infrared_v4.container.js.bundle"
   }
 ]
