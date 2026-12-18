@@ -354,7 +354,9 @@
           "sync": []
         }
       },
-      "usedIn": [],
+      "usedIn": [
+        "./App"
+      ],
       "usedExports": [],
       "fallback": ""
     }
@@ -366,7 +368,8 @@
       "id": "infrared:App",
       "name": "App",
       "requires": [
-        "react-native"
+        "react-native",
+        "react"
       ],
       "file": "remotes/infrared/App",
       "assets": {
