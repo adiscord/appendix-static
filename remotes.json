@@ -50,10 +50,10 @@
   },
   {
     "id": "infrared",
-    "version": 4,
+    "version": 5,
     "glyph": "💡",
     "label": "ИК-пульт",
     "color": "#ff9f43",
-    "entry": "https://adiscord.github.io/appendix-static/infrared/v4/{platform}/infrared_v4.container.js.bundle"
+    "entry": "https://adiscord.github.io/appendix-static/infrared/v5/{platform}/infrared_v5.container.js.bundle"
   }
 ]
