@@ -1,35 +1,35 @@
 [
   {
     "id": "calculator",
-    "version": 5,
+    "version": 6,
     "glyph": "÷",
     "label": "Calculator",
     "color": "#ff9f0a",
-    "entry": "https://adiscord.github.io/appendix-static/calculator/v5/{platform}/calculator_v5.container.js.bundle"
+    "entry": "https://adiscord.github.io/appendix-static/calculator/v6/{platform}/calculator_v6.container.js.bundle"
   },
   {
     "id": "todos",
-    "version": 8,
+    "version": 9,
     "glyph": "✓",
     "label": "Todos",
     "color": "#34c759",
-    "entry": "https://adiscord.github.io/appendix-static/todos/v8/{platform}/todos_v8.container.js.bundle"
+    "entry": "https://adiscord.github.io/appendix-static/todos/v9/{platform}/todos_v9.container.js.bundle"
   },
   {
     "id": "weather",
-    "version": 5,
+    "version": 6,
     "glyph": "☁",
     "label": "Weather",
     "color": "#64d2ff",
-    "entry": "https://adiscord.github.io/appendix-static/weather/v5/{platform}/weather_v5.container.js.bundle"
+    "entry": "https://adiscord.github.io/appendix-static/weather/v6/{platform}/weather_v6.container.js.bundle"
   },
   {
     "id": "snake",
-    "version": 4,
+    "version": 5,
     "glyph": "◎",
     "label": "Snake",
     "color": "#30d158",
-    "entry": "https://adiscord.github.io/appendix-static/snake/v4/{platform}/snake_v4.container.js.bundle"
+    "entry": "https://adiscord.github.io/appendix-static/snake/v5/{platform}/snake_v5.container.js.bundle"
   },
   {
     "id": "memory",
@@ -41,12 +41,12 @@
   },
   {
     "id": "glow",
-    "version": 11,
+    "version": 12,
     "glyph": "●",
     "label": "Glow",
     "color": "#ffd60a",
     "fullscreen": true,
-    "entry": "https://adiscord.github.io/appendix-static/glow/v11/{platform}/glow_v11.container.js.bundle"
+    "entry": "https://adiscord.github.io/appendix-static/glow/v12/{platform}/glow_v12.container.js.bundle"
   },
   {
     "id": "infrared",
