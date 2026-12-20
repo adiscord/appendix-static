@@ -1,59 +1,59 @@
 [
   {
     "id": "calculator",
-    "version": 6,
+    "version": 7,
     "glyph": "÷",
     "label": "Calculator",
     "color": "#ff9f0a",
-    "entry": "https://adiscord.github.io/appendix-static/calculator/v6/{platform}/calculator_v6.container.js.bundle"
+    "entry": "https://adiscord.github.io/appendix-static/calculator/v7/{platform}/calculator_v7.container.js.bundle"
   },
   {
     "id": "todos",
-    "version": 9,
+    "version": 10,
     "glyph": "✓",
     "label": "Todos",
     "color": "#34c759",
-    "entry": "https://adiscord.github.io/appendix-static/todos/v9/{platform}/todos_v9.container.js.bundle"
+    "entry": "https://adiscord.github.io/appendix-static/todos/v10/{platform}/todos_v10.container.js.bundle"
   },
   {
     "id": "weather",
-    "version": 6,
+    "version": 7,
     "glyph": "☁",
     "label": "Weather",
     "color": "#64d2ff",
-    "entry": "https://adiscord.github.io/appendix-static/weather/v6/{platform}/weather_v6.container.js.bundle"
+    "entry": "https://adiscord.github.io/appendix-static/weather/v7/{platform}/weather_v7.container.js.bundle"
   },
   {
     "id": "snake",
-    "version": 5,
+    "version": 6,
     "glyph": "◎",
     "label": "Snake",
     "color": "#30d158",
-    "entry": "https://adiscord.github.io/appendix-static/snake/v5/{platform}/snake_v5.container.js.bundle"
+    "entry": "https://adiscord.github.io/appendix-static/snake/v6/{platform}/snake_v6.container.js.bundle"
   },
   {
     "id": "memory",
-    "version": 3,
+    "version": 4,
     "glyph": "♠",
     "label": "Memory",
     "color": "#bf5af2",
-    "entry": "https://adiscord.github.io/appendix-static/memory/v3/{platform}/memory_v3.container.js.bundle"
+    "entry": "https://adiscord.github.io/appendix-static/memory/v4/{platform}/memory_v4.container.js.bundle"
   },
   {
     "id": "glow",
-    "version": 12,
+    "version": 13,
     "glyph": "●",
     "label": "Glow",
     "color": "#ffd60a",
     "fullscreen": true,
-    "entry": "https://adiscord.github.io/appendix-static/glow/v12/{platform}/glow_v12.container.js.bundle"
+    "entry": "https://adiscord.github.io/appendix-static/glow/v13/{platform}/glow_v13.container.js.bundle"
   },
   {
     "id": "infrared",
-    "version": 5,
+    "version": 7,
     "glyph": "💡",
     "label": "ИК-пульт",
     "color": "#ff9f43",
-    "entry": "https://adiscord.github.io/appendix-static/infrared/v5/{platform}/infrared_v5.container.js.bundle"
+    "entry": "https://adiscord.github.io/appendix-static/infrared/v7/{platform}/infrared_v7.container.js.bundle"
   }
 ]
